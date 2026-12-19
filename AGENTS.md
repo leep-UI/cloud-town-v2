@@ -1,7 +1,7 @@
 # 《云朵小镇 · Cloud Town》 (`cloud_town`)
 
 ## Project Overview
-- **Application ID**: `com.example.cloudtown.p62c0a1b`
+- **Application ID**: `com.picovr.cloudtown`
 - **SDK**: PICO Spatial SDK BOM `6.2.8` (`gradle/libs.versions.toml`), Kotlin `2.1.20`, Jetpack Compose, `PicoTheme`, `DefaultWindowContainer`, `Augment`, and `Stage(StageStyle.Full)`.
 - **UI Policy (Hard Constraint)**: All 2D UI uses native SpatialUI (`com.pico.spatial.ui.design.*`) wrapped in `PicoTheme`. `androidx.compose.material` and `androidx.compose.material3` are strictly forbidden.
 - **Procedural Assets**: All 3D `.usdz` models, `.png` textures, and `.wav` audio files under `app/src/main/assets/` are procedurally generated via `tools/generate_cloud_town_assets.py` (Python stdlib only).
@@ -18,5 +18,5 @@
 $env:JAVA_HOME = "E:\pico_sdk\.pico\primer-cli\jdk\jdk-21.0.13.1+2"
 .\gradlew.bat assembleDebug testDebugUnitTest
 pico-cli app install app\build\outputs\apk\debug\app-debug.apk --replace --device emulator-5554
-pico-cli app launch com.example.cloudtown.p62c0a1b --activity .platform.LaunchActivity --device emulator-5554
+pico-cli app launch com.picovr.cloudtown --activity .platform.LaunchActivity --device emulator-5554
 ```

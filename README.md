@@ -7,7 +7,7 @@
 ## 工程信息
 
 - **工程名**：`cloud_town`
-- **包名**：`com.example.cloudtown.p62c0a1b`
+- **包名**：`com.picovr.cloudtown`
 - **版本**：`versionCode = 1`、`versionName = "1.0"`
 - **编译配置**：`compileSdk = 35`、`minSdk = 35`、`targetSdk = 35`、`arm64-v8a`
 - **Spatial SDK**：`com.pico.spatial:spatial-sdk-bom:6.2.8`
@@ -73,13 +73,13 @@ $env:JAVA_HOME = "$env:USERPROFILE\.pico\primer-cli\jdk\jdk-21.0.13.1+2"
 .\gradlew.bat assembleDebug compileDebugUnitTestKotlin --no-daemon
 ```
 - 输出 APK 路径：`app/build/outputs/apk/debug/app-debug.apk`
-- 单元测试：`app/src/test/java/com/example/cloudtown/p62c0a1b/CloudTownStateHolderTest.kt`（JDK 21 `JUnitCore` 运行 7/7 通过）
+- 单元测试：`app/src/test/java/com/picovr/cloudtown/CloudTownStateHolderTest.kt`（JDK 21 `JUnitCore` 运行 7/7 通过）
 
 ### 2. 干净安装、授权与启动
 ```powershell
 adb -s <device-id> install -r app/build/outputs/apk/debug/app-debug.apk
-adb -s <device-id> shell pm grant com.example.cloudtown.p62c0a1b com.picovr.permission.SPATIAL_DATA
-pico-cli app launch com.example.cloudtown.p62c0a1b -d <device-id>
+adb -s <device-id> shell pm grant com.picovr.cloudtown com.picovr.permission.SPATIAL_DATA
+pico-cli app launch com.picovr.cloudtown -d <device-id>
 ```
 
 ---

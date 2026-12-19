@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.cloudtown.p62c0a1b"
+    namespace = "com.picovr.cloudtown"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.cloudtown.p62c0a1b"
+        applicationId = "com.picovr.cloudtown"
         minSdk = 35
         targetSdk = 35
         versionCode = 1

@@ -1,15 +1,15 @@
 {
   "contractVersion": 1,
-  "packageName": "com.example.cloudtown.p62c0a1b",
+  "packageName": "com.picovr.cloudtown",
   "components": [
     {
-      "contractId": "entity:f1f6f53c75304315",
-      "semanticAnchor": "f1f6f53c75304315",
+      "contractId": "entity:2765b563e84b8e5f",
+      "semanticAnchor": "2765b563e84b8e5f",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 907,
-        "endLine": 912,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 990,
+        "endLine": 995,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.house",
@@ -43,13 +43,13 @@
       }
     },
     {
-      "contractId": "entity:f3faea00b16780f8",
-      "semanticAnchor": "f3faea00b16780f8",
+      "contractId": "entity:ea60ef2b02a881b1",
+      "semanticAnchor": "ea60ef2b02a881b1",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 930,
-        "endLine": 935,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 1013,
+        "endLine": 1018,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.tree",
@@ -83,13 +83,13 @@
       }
     },
     {
-      "contractId": "entity:a33bfd20f11d3deb",
-      "semanticAnchor": "a33bfd20f11d3deb",
+      "contractId": "entity:1721871e464565ca",
+      "semanticAnchor": "1721871e464565ca",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 953,
-        "endLine": 958,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 1036,
+        "endLine": 1041,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.windmill",
@@ -123,13 +123,13 @@
       }
     },
     {
-      "contractId": "entity:8d05c7bf4b575080",
-      "semanticAnchor": "8d05c7bf4b575080",
+      "contractId": "entity:02ec2381ac14ca27",
+      "semanticAnchor": "02ec2381ac14ca27",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 994,
-        "endLine": 999,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 1077,
+        "endLine": 1082,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.lamp",
@@ -163,13 +163,13 @@
       }
     },
     {
-      "contractId": "entity:92293f27ec33f050",
-      "semanticAnchor": "92293f27ec33f050",
+      "contractId": "entity:72eccd33574ad0e9",
+      "semanticAnchor": "72eccd33574ad0e9",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 1043,
-        "endLine": 1048,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 1145,
+        "endLine": 1150,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.cloud",
@@ -203,13 +203,13 @@
       }
     },
     {
-      "contractId": "entity:f6f33742d1ea1b8a",
-      "semanticAnchor": "f6f33742d1ea1b8a",
+      "contractId": "entity:94531dc00ecd7004",
+      "semanticAnchor": "94531dc00ecd7004",
       "kind": "entity",
       "source": {
-        "file": "app/src/main/java/com/example/cloudtown/p62c0a1b/spatial/CloudTown3DViewport.kt",
-        "line": 1066,
-        "endLine": 1071,
+        "file": "app/src/main/java/com/picovr/cloudtown/spatial/CloudTown3DViewport.kt",
+        "line": 1168,
+        "endLine": 1173,
         "symbol": "CloudTown3DViewport"
       },
       "semanticId": "cloudtown.celestial",
