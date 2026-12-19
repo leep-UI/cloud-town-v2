@@ -9,7 +9,7 @@
 - **工程名**：`cloud_town`
 - **包名**：`com.picovr.cloudtown`
 - **版本**：`versionCode = 1`、`versionName = "1.0"`
-- **编译配置**：`compileSdk = 35`、`minSdk = 35`、`targetSdk = 35`、`arm64-v8a`
+- **编译配置**：`compileSdk = 35`、`minSdk = 34`、`targetSdk = 34`、`arm64-v8a`
 - **Spatial SDK**：`com.pico.spatial:spatial-sdk-bom:6.2.8`
 - **空间架构**：1 个真 3D 体积主舞台（`Form.Volumetric` + `StageStyle.Mixed`）+ 3 个支持独立弹出 `WindowContainer` 的悬浮窗口，通过 `CloudTownUiState` + `StateFlow` 双向实时联动。
 

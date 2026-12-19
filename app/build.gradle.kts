@@ -10,8 +10,8 @@ android {
 
     defaultConfig {
         applicationId = "com.picovr.cloudtown"
-        minSdk = 35
-        targetSdk = 35
+        minSdk = 34
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
 
